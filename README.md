@@ -55,6 +55,13 @@ python -m streamlit run app.py
 ## Project Outcome
 The analysis provides insights into shipment patterns, logistics costs, product distribution, and delivery performance to support data-driven supply chain decisions.
 
+## Project Presentation Video
+
+Watch the complete project demonstration:
+
+[Click here to watch the FedEx Supply Chain Analytics presentation]
+https://drive.google.com/file/d/1UCR-BIj0pwBpDyaTxSXsVejzzkbuwoGY/view?usp=sharing
+
 ## Author
 **Pridhvi Raju Dasi**
 
