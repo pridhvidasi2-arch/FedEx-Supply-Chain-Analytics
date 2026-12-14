@@ -59,8 +59,7 @@ The analysis provides insights into shipment patterns, logistics costs, product 
 
 Watch the complete project demonstration:
 
-[Click here to watch the FedEx Supply Chain Analytics presentation]
-https://drive.google.com/file/d/1UCR-BIj0pwBpDyaTxSXsVejzzkbuwoGY/view?usp=sharing
+[Watch the FedEx Supply Chain Analytics Presentation](https://drive.google.com/file/d/1UCR-BIj0pwBpDyaTxSXsVejzzkbuwoGY/view?usp=sharing)
 
 ## Author
 **Pridhvi Raju Dasi**
