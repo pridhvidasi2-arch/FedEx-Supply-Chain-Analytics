@@ -52,6 +52,11 @@ pip install pandas streamlit
 python -m streamlit run app.py
 ```
 
+
+## Project Notebook
+
+[Open Google Colab Notebook](https://colab.research.google.com/drive/1Zs3LEu4wFod4EmPSbaoHD7JYpHLc6Vl0?usp=sharing)
+
 ## Project Outcome
 The analysis provides insights into shipment patterns, logistics costs, product distribution, and delivery performance to support data-driven supply chain decisions.
 
